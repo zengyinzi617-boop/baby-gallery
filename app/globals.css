@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #ff7733;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+.swiper-slide {
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.swiper-slide-active {
+  transform: scale(1.05);
+}
+
+.gallery-gradient {
+  background: linear-gradient(
+    135deg,
+    #fff5eb 0%,
+    #ffe0cc 25%,
+    #ffc299 50%,
+    #ffe0cc 75%,
+    #fff5eb 100%
+  );
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.heart-float {
+  animation: heartFloat 3s ease-in-out infinite;
+}
+
+@keyframes heartFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.1); }
+}
+
+.caption-fade {
+  animation: captionFade 1s ease-out forwards;
+  animation-delay: 0.5s;
+  opacity: 0;
+}
+
+@keyframes captionFade {
+  to { opacity: 1; }
+}
